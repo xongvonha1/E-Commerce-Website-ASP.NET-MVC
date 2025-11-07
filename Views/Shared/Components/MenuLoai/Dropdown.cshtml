@@ -1,0 +1,9 @@
+@model IEnumerable<ECommerceMVC.ViewModels.MenuLoaiVM>
+
+@foreach (var item in Model)
+{
+    <option value="Pest Control-2">
+    <a asp-controller="HangHoa" asp-action="Index" asp-route-loai=
+    "@item.MaLoai">@item.TenLoai (@item.Soluong)</a>
+    </option>
+}

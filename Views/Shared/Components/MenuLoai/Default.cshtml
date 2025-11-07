@@ -1,0 +1,15 @@
+@model IEnumerable<ECommerceMVC.ViewModels.MenuLoaiVM>
+
+
+@foreach (var item in Model)
+{
+    <li>
+        <div class="categories-item">
+            <a class="text-dark" 
+            asp-controller="HangHoa" asp-action="Index"
+            asp-route-loai="@item.MaLoai"><i class="fas fa-apple-alt text-secondary me-2"></i> 
+            @item.TenLoai</a>
+            <span>(@item.Soluong)</span>
+        </div>
+    </li>
+}
